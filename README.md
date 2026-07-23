@@ -1,8 +1,10 @@
 # Jonas Alfonso
 
-I build practical AI automation systems for small and medium-sized businesses.
+I'm an AI automation builder and the founder of [Oleo Agency](https://jonasalfonso.com). I design and build practical systems that help businesses respond faster, capture opportunities, and reduce repetitive work.
 
-Founder of [Oleo Agency](https://jonasalfonso.com), focused on AI receptionists, WhatsApp and Instagram automation, client reactivation, voice AI, and connected CRM workflows.
+My work includes AI receptionists, WhatsApp and Instagram agents, voice AI, lead reactivation, booking systems, CRM synchronization, and internal workflow automation. I also build product prototypes such as Network OS, Trackeamonos, and TestMyAgent.pro.
+
+I care about shipping usable systems, not AI demos that never reach real customers.
 
 ## What I work with
 
